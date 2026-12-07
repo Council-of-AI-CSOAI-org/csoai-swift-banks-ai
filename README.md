@@ -9,7 +9,7 @@ URL: https://councilof.ai
 The CSOAI board lives at `councilof.ai/board`. It shows every measurement we've issued. The whole thing — including signature verification — fits in a single HTTP request:
 
 ```bash
-curl -s https://councilof.ai/api/gspc | jq '.cards | length'
+curl -s https://councilof.ai/api/gspc | jq '.axes | length'
 ```
 
 That tells you how many signed cards exist. Want to verify one?
@@ -38,6 +38,6 @@ This is what governance looks like when the artifact is the receipt, not the cer
 
 ## About CSOAI
 
-CSOAI (Council of AI) is the UK's sovereign AI governance measurement body.
+CSOAI (Council of AI, operated by CSOAI Ltd, UK company 16939677) is an independent AI-behaviour measurement and evidence organisation.
 Live board: https://councilof.ai/board
 22 axes measured, signed, verifiable.
